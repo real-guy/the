@@ -1,1 +1,4 @@
+# From EaglercraftNOA Launcher
 Eaglercraft Scratch.html binary
+1.18.2-JS.html filter=lfs diff=lfs merge=lfs -text
+1.18.2-WASM.html filter=lfs diff=lfs merge=lfs -text
